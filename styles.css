@@ -1,31 +1,46 @@
 html {
-    background-color: #2D200D;
+    background-color: #221400;
     font-family: "Ubuntu Mono";
+
+    color: #7C4800;
+}
+
+body {
+    margin-top: 5px;
 }
 
 nav {
     border-bottom: 3px solid #7C4800;
     font-size: 32px;
-    color: #7C4800;
     padding-bottom: 5px;
+    
     display: flex;
+
+    user-select: none;
 }
 
-a {
+nav a {
     color: inherit;
     text-decoration: none;
 }
 
-ul {
-    list-style-type: none;
-    padding-left: 0;
+.site-title {
+    justify-self: flex-start;
+    flex-shrink: 0;
 }
 
-li {
-    display: inline-block;
+.other-links {
+    margin-left: auto;
+    justify-self: flex-end;
 }
 
-img {
-    /* aspect-ratio: 1.0; */
-    object-fit: cover;
+#cat-img {
+    height: 0.9em;
+    padding-bottom: 0.1em;
+
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    image-rendering: pixelated;
+    
+    vertical-align: middle;
 }
