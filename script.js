@@ -5,11 +5,13 @@ const catElement = document.getElementById("cat-img");
 // console.log(catElement);
 
 function blinkCursor() {
-    if(cursorElement.innerText == "> █") {
-        cursorElement.innerText = ">  ";
+    if(cursorElement.style.backgroundColor == "rgb(124, 72, 0)") {
+        cursorElement.style.backgroundColor = "rgb(34, 20, 0)";
     }else {
-        cursorElement.innerText = "> █";
+        cursorElement.style.backgroundColor = "rgb(124, 72, 0)";
     }
+
+    // console.log(cursorElement.style.backgroundColor);
 
     setTimeout(
         () => {
@@ -25,7 +27,7 @@ function updateCat() {
         catElement.src = "Icon1.png";
     }
 
-    console.log(catElement.src);
+    // console.log(catElement.src);
 
     setTimeout(
         () => {
