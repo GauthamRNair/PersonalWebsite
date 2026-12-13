@@ -1,0 +1,31 @@
+html {
+    background-color: #2D200D;
+    font-family: "Ubuntu Mono";
+}
+
+nav {
+    border-bottom: 3px solid #7C4800;
+    font-size: 32px;
+    color: #7C4800;
+    padding-bottom: 5px;
+    display: flex;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+li {
+    display: inline-block;
+}
+
+img {
+    /* aspect-ratio: 1.0; */
+    object-fit: cover;
+}
