@@ -179,6 +179,10 @@ th {
 }
 
 @media (max-width:768px) {
+    .main-contents {
+        margin-left: 1em;
+    }
+
     .what-col {
         display:none;
     }
