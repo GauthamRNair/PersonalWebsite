@@ -1,16 +1,34 @@
-html {
-    background-color: #221400;
-    font-family: "Ubuntu Mono";
+:root {
+    --main-color: rgb(255, 136, 0);
+    --light-color: rgb(243, 184, 118);
+    --dim-color: rgb(124, 72, 0);
+    --bg-color: rgb(34, 20, 0);
+}
 
-    color: #7C4800;
+html {
+    background-color: var(--bg-color);
+    font-family: "Ubuntu Mono", monospace;
+
+    color: var(--dim-color);
 }
 
 body {
     margin-top: 5px;
 }
 
+/* putting the scanline overlay */
+body::after {
+    margin: 0;
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 99;
+    background-image: repeating-linear-gradient(to bottom, #00000000, #1b100060 4px, #00000000 8px);
+    pointer-events: none; /* lets you interact through it */
+}
+
 nav {
-    border-bottom: 3px solid #7C4800;
+    border-bottom: 3px solid var(--dim-color);
     font-size: 32px;
     padding-bottom: 5px;
     
@@ -32,6 +50,15 @@ nav a {
 .other-links {
     margin-left: auto;
     justify-self: flex-end;
+}
+
+.other-links a {
+    color: var(--main-color);
+}
+
+.other-links a:hover {
+    background-color: var(--main-color);
+    color: var(--bg-color);
 }
 
 #cat-img {
@@ -62,7 +89,7 @@ nav a {
 
 .main-contents p {
     margin-top: 0;
-    padding-left: 3.5em;
+    padding-left: 1.5em;
 }
 
 .main-contents a {
@@ -70,17 +97,104 @@ nav a {
     /* text-decoration: none; */
 }
 
+/* unindent and bold the whole command line (including the $) */
+p.full-command {
+    font-weight: bold;
+    color: var(--dim-color);
+    margin: 0;
+    padding: 0;
+}
+
+.command {
+    color: var(--light-color);
+}
+
+#whoami {
+    color: var(--main-color);
+    padding-right: 1em;
+}
+
+table {
+    padding-left: 1.5em;
+}
+
+.main-contents a:hover {
+    background-color: var(--light-color);
+    color: var(--bg-color);
+}
+
+th {
+    text-align: left;
+}
+
+.pid-col {
+   width: 5em; 
+}
+
+.name-col {
+   width: 8em; 
+}
+
+.what-col {
+    width: auto;
+}
+
+#desktop-contacts {
+    color: var(--light-color);
+    padding-right: 1em;
+}
+
 #cursor-line {
-    width: 3.2em;
+    width: 1.5em;
     display: inline-flex;
     align-items: center;
     justify-content: space-between;
 }
 
 #blinking-cursor {
-    width: 1em;
-    height: 2em;
+    width: 0.5em;
+    height: 1em;
 
-    margin-top: 0.75em;
-    background-color: #7C4800;
+    /* margin-top: 0.75em; */
+    background-color: var(--main-color);
+}
+
+/* all the mobile stuff */
+
+.mobile-nav {
+    display: none;
+}
+
+#mobile-contacts {
+    display: none;
+}
+
+@media (max-width:768px) {
+    .what-col {
+        display:none;
+    }
+
+    .desktop-nav {
+        display: none;
+    }
+
+    .mobile-nav {
+        display: inline;
+    }
+
+    #cat-img {
+        display: none;
+    }
+}
+
+@media (max-width:528px) {
+    #desktop-contacts {
+        display: none;
+    }
+
+    #mobile-contacts {
+        display: inline;
+        color: var(--light-color);
+        padding-right: 1em;
+    }
 }

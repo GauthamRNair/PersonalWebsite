@@ -1,14 +1,18 @@
 const cursorElement = document.getElementById("blinking-cursor");
 const catElement = document.getElementById("cat-img");
 
+const rootStyles = getComputedStyle(document.documentElement);
+const cursorOnColor = rootStyles.getPropertyValue("--main-color").trim();
+const cursorOffColor = rootStyles.getPropertyValue("--bg-color").trim();
+
 // console.log(cursorElement);
 // console.log(catElement);
 
 function blinkCursor() {
-    if(cursorElement.style.backgroundColor == "rgb(124, 72, 0)") {
-        cursorElement.style.backgroundColor = "rgb(34, 20, 0)";
+    if(cursorElement.style.backgroundColor == cursorOnColor) {
+        cursorElement.style.backgroundColor = cursorOffColor;
     }else {
-        cursorElement.style.backgroundColor = "rgb(124, 72, 0)";
+        cursorElement.style.backgroundColor = cursorOnColor;
     }
 
     // console.log(cursorElement.style.backgroundColor);

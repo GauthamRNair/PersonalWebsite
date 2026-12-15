@@ -3,6 +3,12 @@
     <head>
         <title>Gautham's Site!</title>
         <link rel="stylesheet" href="styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     </head>
     <body>
         <nav>
@@ -11,29 +17,45 @@
             <div class="site-title">
                 <!-- &nbsp; -->
                 
-                <strong>
-                    <a href="https://gautham.app">> gautham.app </a>
-                </strong>
+                <a href="https://gautham.app" style="display: inline-flex; font-weight: bold;">
+                    <div style="margin-left: 0.2em; margin-right: 0.3em;">></div>
+                    <span style="color: #F3B876">gautham.app</span> 
+                </a>
                 
                 <!-- &nbsp; -->
-                |
+                <!-- | -->
             </div>
             
             <!-- All my other links -->
             <div class="other-links">
-                |&nbsp;
+                <!-- |&nbsp; -->
+                <span class="desktop-nav">
+                    <a href="https://gautham.app/work">work</a>
 
-                <a href="https://gautham.app/work">my work</a>
+                    &nbsp;|&nbsp;
 
-                &nbsp;|&nbsp;
+                    <a href="https://gautham.app/notes">notes</a>
 
-                <a href="https://gautham.app/notes">notes</a>
+                    &nbsp;|&nbsp;
 
-                &nbsp;|&nbsp;
+                    <a href="https://gautham.app/resume">resume</a>
 
-                <a href="https://gautham.app/resume">resume</a>
+                    &nbsp;|
+                </span>
 
-                &nbsp;|
+                <span class="mobile-nav">
+                    <a href="https://gautham.app/work">w</a>
+
+                    |
+
+                    <a href="https://gautham.app/notes">n</a>
+
+                    |
+
+                    <a href="https://gautham.app/resume">r</a>
+                    
+                    &nbsp;
+                </span>
             </div>
 
             <div>
@@ -43,39 +65,79 @@
         </nav>
         
         <div class="main-contents">
-            <div class="whoami">
-                <h1>
-                    $ whoami
-                </h1>
-                <p>
-                    > I'm Gautham Nair, a senior at the Texas Academy of Mathematics and Science!
+            <div id="whoami">
+                <p class="full-command">
+                    $ <span class="command">whoami</span>
                 </p>
-            </div>
-            <div class="ps">
-                <h1>
-                    $ ps
-                </h1>
                 <p>
-                    > I'm currently working on my personal site... 
+                    Gautham Nair<span style="color: var(--dim-color);"> // a senior @ TAMS! (Texas Academy of Mathematics and Science)</span>
                     <br>
-                    > I'm also a maintainer of <a href="https://untgrades.app" target="_blank" rel="noopener noreferrer">UNT Grades</a>(check it out)!!
+                    I build stuff for fun.
                 </p>
             </div>
-            <div class="telnet">
-                <h1>
-                    $ telnet
-                </h1>
+            <div id="ps">
+                <p class="full-command">
+                    $ <span class="command">ps</span>
+                </p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="pid-col">PID</th>
+                            <th class="name-col">NAME</th>
+                            <th class="what-col">WHAT</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="color:var(--main-color);">
+                            <td>1</td>
+                            <td style="color:var(--light-color);"><a href="https://www.untgrades.app" target="_blank" rel="noopener noreferrer">untgrades.app</a></td>
+                            <td class="what-col">co-founder/maintainer &middot; grade distributions for UNT classes</td>
+                        </tr>
+                        <tr style="color:var(--main-color);">
+                            <td>2</td>
+                            <td style="color:var(--light-color);"><a href="https://github.com/GauthamRNair/Cloudy" target="_blank" rel="noopener noreferrer">cloudy</a></td>
+                            <td class="what-col">volumetric cloud wallpaper renderer</td>
+                        </tr>
+                        <tr style="color:var(--main-color);">
+                            <td>3</td>
+                            <td style="color:var(--light-color);"><a href="https://github.com/GauthamRNair/Rndmpolls" target="_blank" rel="noopener noreferrer">rndmpolls</a></td>
+                            <td class="what-col">ssh app with random polls</td>
+                        </tr>
+                        <tr style="color:var(--main-color);">
+                            <td>4</td>
+                            <td style="color:var(--light-color);">gautham.app</td>
+                            <td class="what-col">this site <span style="color: var(--dim-color);">(running)</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br>
+            </div>
+            <div id="telnet">
+                <p class="full-command">
+                    $ <span class="command">telnet</span>
+                </p>
                 <p>
-                    > You can find/contact me through my 
-                    <a href="https://www.linkedin.com/in/gauthamrnair/" target="_blank" rel="noopener noreferrer">LinkedIn</a>, 
-                    <a href="mailto:gautham.r.nair@gmail.com" target="_blank" rel="noopener noreferrer">Email</a>, 
-                    or even my <a href="https://github.com/GauthamRNair/" target="_blank" rel="noopener noreferrer">Github</a>
+                    connected. reach me at:
+                    <br>
+                    <span id="desktop-contacts">
+                        <a href="https://www.linkedin.com/in/gauthamrnair/" target="_blank" rel="noopener noreferrer">LinkedIn</a> | 
+                        <a href="mailto:gautham.r.nair@gmail.com" target="_blank" rel="noopener noreferrer">Email</a> | 
+                        <a href="https://github.com/GauthamRNair/" target="_blank" rel="noopener noreferrer">Github</a>
+                    </span>
+                    <span id="mobile-contacts">
+                        - <a href="https://www.linkedin.com/in/gauthamrnair/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <br>
+                        - <a href="mailto:gautham.r.nair@gmail.com" target="_blank" rel="noopener noreferrer">Email</a>
+                        <br>
+                        - <a href="https://github.com/GauthamRNair/" target="_blank" rel="noopener noreferrer">Github</a>
+                    </span>
                 </p>
             </div>
             <div id="cursor-line">
-                <h1>
-                    > 
-                </h1>
+                <p class="full-command">
+                    $ 
+                </p>
                 <div id="blinking-cursor"></div>
             </div>
         </div>
