@@ -159,6 +159,15 @@ th {
     background-color: var(--main-color);
 }
 
+#ls {
+    color: var(--main-color);
+}
+
+.emphasize {
+    font-weight: bold;
+    color: var(--light-color);
+}
+
 /* all the mobile stuff */
 
 .mobile-nav {

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Gautham's Site!</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    </head>
+    <body>
+        <nav>
+            <!-- "&nbsp;" literally just forces " " -->
+
+            <div class="site-title">
+                <!-- &nbsp; -->
+                
+                <a href="/" style="display: inline-flex; font-weight: bold;">
+                    <div style="margin-left: 0.2em; margin-right: 0.3em;">></div>
+                    <span style="color: #F3B876">gautham.app</span> 
+                </a>
+                
+                <!-- &nbsp; -->
+                <!-- | -->
+            </div>
+            
+            <!-- All my other links -->
+            <div class="other-links">
+                <!-- |&nbsp; -->
+                <span class="desktop-nav">
+                    <a href="/work">work</a>
+
+                    &nbsp;|&nbsp;
+
+                    <a href="/notes">notes</a>
+
+                    &nbsp;|&nbsp;
+
+                    <a href="/resume">resume</a>
+
+                    &nbsp;|
+                </span>
+
+                <span class="mobile-nav">
+                    <a href="/work">w</a>
+
+                    |
+
+                    <a href="/notes">n</a>
+
+                    |
+
+                    <a href="/resume">r</a>
+                    
+                    &nbsp;
+                </span>
+            </div>
+
+            <div>
+                <img id="cat-img" src="Icon1.png">
+            </div>
+    
+        </nav>
+        
+        <div class="main-contents">
+            <div id="ls">
+                <p class="full-command">
+                    $ <span class="command">ls</span>
+                </p>
+                <p>
+                    Co-author on BIBM Conference Paper
+                    <span style="color: var(--dim-color); font-size: 24px; display: block; padding-inline: 1em;">
+                        Bailu Zhang, <span class="emphasize">Gautham Nair</span>, Shichao Feng, Mauro Aviles Santos, Shuiyi Liu, Dongyu Wang, Yi Xiong, Chongle Pan, Xuan Guo. "Automated Curation of Gene-Reaction Associations in Genome-Scale Metabolic Models with Large Language Models." 
+                        <em>IEEE International Conference on Bioinformatics and Biomedicine (BIBM) Workshops, IDASB</em>, Dallas, TX, 2026.
+                    </span>
+
+                    <br>
+                    
+                    UNT Grades
+                    <span style="color: var(--dim-color); font-size: 24px; display: block; padding-inline: 1em;">
+                        <span class="emphasize">Co-founder</span> and <span class="emphasize">current maintainer</span> of UNT's grade distribution viewer. 
+                        Averaging around <span class="emphasize">1,500</span> weekly visitors near course registration times.
+                    </span>
+
+                    <br>
+                    
+                    Daedalus Labs
+                    <span style="color: var(--dim-color); font-size: 24px; display: block; padding-inline: 1em;">
+                        <span class="emphasize">Chief Systems Officer</span> for <span class="emphasize"><a href="https://thedaedaluslabs.com">Daedalus Labs</a></span>, 
+                        a startup who strives to use polymers to cool down solar panels for increased effiency.
+                    </span>
+                </p>
+            </div>
+            
+            <div id="cursor-line">
+                <p class="full-command">
+                    $ 
+                </p>
+                <div id="blinking-cursor"></div>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+
+    </body>
+</html>
