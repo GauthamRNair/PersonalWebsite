@@ -27,3 +27,5 @@ npx wrangler deploy
 
 # Credits
 - [Ubuntu Mono](https://fonts.google.com/specimen/Ubuntu+Mono) from Google Fonts
+- I was also inspired by the TVA Tempad design from the show *Loki*
+- I did not use AI for desigining or coding this project. Any AI assistance was purely by Google's AI Overview at the maximum.
