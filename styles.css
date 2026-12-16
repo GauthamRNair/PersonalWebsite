@@ -168,7 +168,7 @@ th {
     color: var(--light-color);
 }
 
-#untgrades:hover {
+#work-link:hover {
     background-color: var(--main-color);
     color: var(--bg-color);
 }
