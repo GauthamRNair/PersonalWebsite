@@ -22,6 +22,15 @@ Then open the localhost URL it prints.
 npx wrangler deploy
 ```
 
+# TODO
+ - Add site favicon (maybe a ">" or a terminal cursor)
+ - Update resume with the latest info
+ - Have cloudflare visitor tracking auto save
+ - Different font size for mobile?
+ - Switch to webp rather than png?
+ - Maybe add a photo of me?
+ - Make a new professional email for just recieving any emails.
+
 # Preview
 ![gautham.app home page](preview.png)
 
