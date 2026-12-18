@@ -1,3 +1,5 @@
+// ANIMATIONS
+
 const cursorElement = document.getElementById("blinking-cursor");
 const catElement = document.getElementById("cat-img");
 
@@ -42,3 +44,68 @@ function updateCat() {
 
 requestAnimationFrame(blinkCursor);
 requestAnimationFrame(updateCat);
+
+
+// MOBILE NAV DROPDOWN
+const wLink = document.getElementById("w");
+const nLink = document.getElementById("n");
+const rLink = document.getElementById("r");
+const wDropLink = document.getElementById("w-drop");
+const nDropLink = document.getElementById("n-drop");
+const rDropLink = document.getElementById("r-drop");
+var wShown = false;
+var nShown = false;
+var rShown = false;
+
+// "w" opens "work" dropdown for the first click THEN works as a link
+wLink.addEventListener('click', (event) => {
+    if (!wShown) {
+        event.preventDefault(); // stop da link
+        
+        // close any other drops
+        nDropLink.style.display = "none";
+        nShown = false;
+        rDropLink.style.display = "none";
+        rShown = false;
+
+        // open this drop
+        wDropLink.style.display = "block";
+        wShown = true;
+    }
+});
+
+// "n" opens "notes" dropdown for the first click THEN works as a link
+nLink.addEventListener('click', (event) => {
+    if (!nShown) {
+        event.preventDefault(); // stop da link
+        
+        // close any other drops
+        wDropLink.style.display = "none";
+        wShown = false;
+        rDropLink.style.display = "none";
+        rShown = false;
+
+        // open this drop
+        nDropLink.style.display = "block";
+        nShown = true;
+    }
+});
+
+// "r" opens "resume" dropdown for the first click THEN works as a link
+rLink.addEventListener('click', (event) => {
+    if (!rShown) {
+        event.preventDefault(); // stop da link
+        
+        // close any other drops
+        nDropLink.style.display = "none";
+        nShown = false;
+        wDropLink.style.display = "none";
+        wShown = false;
+
+        // open this drop
+        rDropLink.style.display = "block";
+        rShown = true;
+    }
+});
+
+
